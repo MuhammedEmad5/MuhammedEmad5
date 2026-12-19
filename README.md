@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:1E3A8A,100:3B82F6&height=190&section=header&text=Mohamed%20Emad&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Senior%20Flutter%20Developer%20%C2%B7%20Mobile%20%26%20Web&descSize=18&descAlignY=58" width="100%" alt="Mohamed Emad, Senior Flutter Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0A0A0A,50:1E3A8A,100:3B82F6&text=Mohamed%20Emad&fontColor=FFFFFF&fontSize=48&fontAlignY=35&desc=Senior%20Flutter%20Developer&descSize=20&descAlignY=55" width="100%" alt="Mohamed Emad, Senior Flutter Developer"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=560&lines=20%2B+apps+shipped+to+App+Store+%26+Google+Play;E-commerce%2C+fintech+%26+payments+apps;Arabic+%2F+RTL+apps+for+Egypt+and+Saudi+Arabia;Next.js+web+frontends+too" alt="Typing intro"/>
